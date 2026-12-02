@@ -42,3 +42,6 @@ compile_commands.json
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# 本地截图（不提交）
+screenshots/
